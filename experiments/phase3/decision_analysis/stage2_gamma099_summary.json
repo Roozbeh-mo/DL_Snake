@@ -1,0 +1,2672 @@
+{
+  "label": "stage2_gamma099",
+  "model": "E:\\DL_TEST\\DL_Snake\\models\\optimized\\dqn_model_stage2_best.pt",
+  "episodes": 500,
+  "seed_start": 100000,
+  "total_steps": 231567,
+  "terminal_decisions": 500,
+  "reckless_terminal_decisions": 445,
+  "fatal_reckless_share_of_episodes": 0.89,
+  "total_reckless_steps": 445,
+  "total_forced_danger_steps": 48,
+  "all_reckless_terminal": {
+    "count": 445,
+    "death_causes": {
+      "wall_bottom": 55,
+      "self_body_mid_body": 343,
+      "wall_right": 16,
+      "wall_left": 19,
+      "wall_top": 9,
+      "self_body_tail_area": 3
+    },
+    "chosen_action_counts": {
+      "RIGHT": 184,
+      "LEFT": 162,
+      "STRAIGHT": 99
+    },
+    "best_safe_action_counts": {
+      "LEFT": 166,
+      "STRAIGHT": 156,
+      "RIGHT": 123
+    },
+    "n_safe_actions_counts": {
+      "1": 289,
+      "2": 156
+    },
+    "mean_chosen_q": -5.3465,
+    "mean_best_safe_q": -12.2707,
+    "mean_chosen_q_minus_best_safe_q": 6.9242,
+    "median_chosen_q_minus_best_safe_q": 4.8104,
+    "mean_q_gap_top2": 5.4414,
+    "mean_snake_length": 43.87,
+    "mean_score": 40.87,
+    "mean_obstacle_distance_straight": 2.4,
+    "mean_obstacle_distance_right": 1.8,
+    "mean_obstacle_distance_left": 2.16,
+    "examples": [
+      {
+        "seed": 100000,
+        "step": 336,
+        "score": 34,
+        "steps_since_food": 14,
+        "snake_length": 37,
+        "head": [
+          9,
+          9
+        ],
+        "direction": 0,
+        "food": [
+          4,
+          3
+        ],
+        "state": [
+          1.0,
+          1.0,
+          0.0,
+          0.1,
+          0.1,
+          1.0,
+          -0.555556,
+          -0.666667,
+          0.613631,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.12,
+          0.13,
+          0.37
+        ],
+        "action": 1,
+        "action_name": "RIGHT",
+        "q_values": [
+          -52.419731,
+          -0.851457,
+          -1.526062
+        ],
+        "safe_action_ids": [
+          2
+        ],
+        "safe_action_names": [
+          "LEFT"
+        ],
+        "n_safe_actions": 1,
+        "danger_flags": [
+          1,
+          1,
+          0
+        ],
+        "chosen_was_dangerous": true,
+        "safe_alternative_exists": true,
+        "obstacle_distance_cells": {
+          "straight": 1.0,
+          "right": 1.0,
+          "left": 10.0
+        },
+        "reachable_space_now_cells": 13,
+        "reachable_space_after_actions_cells": {
+          "straight": 0,
+          "right": 0,
+          "left": 12
+        },
+        "chosen_q_minus_best_safe_q": 0.674605,
+        "board_ascii": "......ooo.\n.....oo.o.\n........o.\n....*...o.\n...oooooo.\n...o...oo.\n..ooooo...\n..o.oooo..\n..oooo.oo.\n...oo...oH",
+        "end_cause": "wall_bottom",
+        "is_fatal_reckless": true,
+        "is_fatal_forced": false
+      },
+      {
+        "seed": 100001,
+        "step": 585,
+        "score": 51,
+        "steps_since_food": 30,
+        "snake_length": 54,
+        "head": [
+          8,
+          7
+        ],
+        "direction": 3,
+        "food": [
+          1,
+          1
+        ],
+        "state": [
+          0.0,
+          1.0,
+          1.0,
+          0.6,
+          0.1,
+          0.1,
+          0.666667,
+          -0.777778,
+          0.724356,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.2,
+          0.0,
+          0.0,
+          0.21,
+          0.54
+        ],
+        "action": 2,
+        "action_name": "LEFT",
+        "q_values": [
+          -6.73208,
+          -24.926182,
+          -6.400317
+        ],
+        "safe_action_ids": [
+          0
+        ],
+        "safe_action_names": [
+          "STRAIGHT"
+        ],
+        "n_safe_actions": 1,
+        "danger_flags": [
+          0,
+          1,
+          1
+        ],
+        "chosen_was_dangerous": true,
+        "safe_alternative_exists": true,
+        "obstacle_distance_cells": {
+          "straight": 6.0,
+          "right": 1.0,
+          "left": 1.0
+        },
+        "reachable_space_now_cells": 21,
+        "reachable_space_after_actions_cells": {
+          "straight": 20,
+          "right": 0,
+          "left": 0
+        },
+        "chosen_q_minus_best_safe_q": 0.331763,
+        "board_ascii": "........oo\n.*oooooooo\n..o......o\nooo......o\no...oo...o\noooooooo.o\noooo.ooo.o\n...oooooHo\n...ooooooo\n.......ooo",
+        "end_cause": "self_body_mid_body",
+        "is_fatal_reckless": true,
+        "is_fatal_forced": false
+      },
+      {
+        "seed": 100002,
+        "step": 490,
+        "score": 42,
+        "steps_since_food": 12,
+        "snake_length": 45,
+        "head": [
+          8,
+          8
+        ],
+        "direction": 2,
+        "food": [
+          4,
+          6
+        ],
+        "state": [
+          1.0,
+          1.0,
+          0.0,
+          0.1,
+          0.1,
+          0.2,
+          0.444444,
+          0.222222,
+          0.351364,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.07,
+          0.08,
+          0.45
+        ],
+        "action": 1,
+        "action_name": "RIGHT",
+        "q_values": [
+          -6.626689,
+          -4.173133,
+          -6.823547
+        ],
+        "safe_action_ids": [
+          2
+        ],
+        "safe_action_names": [
+          "LEFT"
+        ],
+        "n_safe_actions": 1,
+        "danger_flags": [
+          1,
+          1,
+          0
+        ],
+        "chosen_was_dangerous": true,
+        "safe_alternative_exists": true,
+        "obstacle_distance_cells": {
+          "straight": 1.0,
+          "right": 1.0,
+          "left": 2.0
+        },
+        "reachable_space_now_cells": 8,
+        "reachable_space_after_actions_cells": {
+          "straight": 0,
+          "right": 0,
+          "left": 7
+        },
+        "chosen_q_minus_best_safe_q": 2.650414,
+        "board_ascii": "ooooooo...\no.....o...\no.....o...\no.....o...\no.....ooo.\no.....oooo\no...*.oooo\no....ooooo\no.ooooooHo\nooo.......",
+        "end_cause": "self_body_mid_body",
+        "is_fatal_reckless": true,
+        "is_fatal_forced": false
+      },
+      {
+        "seed": 100004,
+        "step": 373,
+        "score": 36,
+        "steps_since_food": 15,
+        "snake_length": 39,
+        "head": [
+          8,
+          7
+        ],
+        "direction": 1,
+        "food": [
+          4,
+          5
+        ],
+        "state": [
+          0.0,
+          1.0,
+          0.0,
+          0.3,
+          0.1,
+          0.2,
+          -0.222222,
+          0.444444,
+          0.351364,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.05,
+          0.06,
+          0.39
+        ],
+        "action": 1,
+        "action_name": "RIGHT",
+        "q_values": [
+          -16.387239,
+          -6.964452,
+          -7.752072
+        ],
+        "safe_action_ids": [
+          0,
+          2
+        ],
+        "safe_action_names": [
+          "STRAIGHT",
+          "LEFT"
+        ],
+        "n_safe_actions": 2,
+        "danger_flags": [
+          0,
+          1,
+          0
+        ],
+        "chosen_was_dangerous": true,
+        "safe_alternative_exists": true,
+        "obstacle_distance_cells": {
+          "straight": 3.0,
+          "right": 1.0,
+          "left": 2.0
+        },
+        "reachable_space_now_cells": 6,
+        "reachable_space_after_actions_cells": {
+          "straight": 5,
+          "right": 0,
+          "left": 5
+        },
+        "chosen_q_minus_best_safe_q": 0.787621,
+        "board_ascii": "....oo....\n....oo....\n....ooooo.\n....oooooo\n.......ooo\n....*..ooo\n.......ooo\n.......oH.\noooo...o..\noooooooo..",
+        "end_cause": "self_body_mid_body",
+        "is_fatal_reckless": true,
+        "is_fatal_forced": false
+      },
+      {
+        "seed": 100005,
+        "step": 531,
+        "score": 46,
+        "steps_since_food": 54,
+        "snake_length": 49,
+        "head": [
+          4,
+          7
+        ],
+        "direction": 0,
+        "food": [
+          6,
+          2
+        ],
+        "state": [
+          0.0,
+          1.0,
+          0.0,
+          0.2,
+          0.1,
+          0.3,
+          0.222222,
+          -0.555556,
+          0.423099,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.07,
+          0.0,
+          0.07,
+          0.08,
+          0.49
+        ],
+        "action": 1,
+        "action_name": "RIGHT",
+        "q_values": [
+          -22.364073,
+          -6.719725,
+          -9.408534
+        ],
+        "safe_action_ids": [
+          0,
+          2
+        ],
+        "safe_action_names": [
+          "STRAIGHT",
+          "LEFT"
+        ],
+        "n_safe_actions": 2,
+        "danger_flags": [
+          0,
+          1,
+          0
+        ],
+        "chosen_was_dangerous": true,
+        "safe_alternative_exists": true,
+        "obstacle_distance_cells": {
+          "straight": 2.0,
+          "right": 1.0,
+          "left": 3.0
+        },
+        "reachable_space_now_cells": 8,
+        "reachable_space_after_actions_cells": {
+          "straight": 7,
+          "right": 0,
+          "left": 7
+        },
+        "chosen_q_minus_best_safe_q": 2.688809,
+        "board_ascii": "ooo.......\no.o.......\no.o.oo*o..\no.oooooo..\noooooooo..\nooo....oo.\no.oo..ooo.\no..oH.oo..\noooooooo..\n..........",
+        "end_cause": "self_body_mid_body",
+        "is_fatal_reckless": true,
+        "is_fatal_forced": false
+      }
+    ]
+  },
+  "by_end_cause": {
+    "self_body_mid_body": {
+      "count": 343,
+      "death_causes": {
+        "self_body_mid_body": 343
+      },
+      "chosen_action_counts": {
+        "LEFT": 120,
+        "RIGHT": 138,
+        "STRAIGHT": 85
+      },
+      "best_safe_action_counts": {
+        "STRAIGHT": 121,
+        "LEFT": 125,
+        "RIGHT": 97
+      },
+      "n_safe_actions_counts": {
+        "1": 218,
+        "2": 125
+      },
+      "mean_chosen_q": -4.7944,
+      "mean_best_safe_q": -11.7847,
+      "mean_chosen_q_minus_best_safe_q": 6.9903,
+      "median_chosen_q_minus_best_safe_q": 4.6927,
+      "mean_q_gap_top2": 5.4472,
+      "mean_snake_length": 43.8,
+      "mean_score": 40.8,
+      "mean_obstacle_distance_straight": 2.26,
+      "mean_obstacle_distance_right": 1.68,
+      "mean_obstacle_distance_left": 2.03,
+      "examples": [
+        {
+          "seed": 100001,
+          "step": 585,
+          "score": 51,
+          "steps_since_food": 30,
+          "snake_length": 54,
+          "head": [
+            8,
+            7
+          ],
+          "direction": 3,
+          "food": [
+            1,
+            1
+          ],
+          "state": [
+            0.0,
+            1.0,
+            1.0,
+            0.6,
+            0.1,
+            0.1,
+            0.666667,
+            -0.777778,
+            0.724356,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.2,
+            0.0,
+            0.0,
+            0.21,
+            0.54
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -6.73208,
+            -24.926182,
+            -6.400317
+          ],
+          "safe_action_ids": [
+            0
+          ],
+          "safe_action_names": [
+            "STRAIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            0,
+            1,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 6.0,
+            "right": 1.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 21,
+          "reachable_space_after_actions_cells": {
+            "straight": 20,
+            "right": 0,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.331763,
+          "board_ascii": "........oo\n.*oooooooo\n..o......o\nooo......o\no...oo...o\noooooooo.o\noooo.ooo.o\n...oooooHo\n...ooooooo\n.......ooo",
+          "end_cause": "self_body_mid_body",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100002,
+          "step": 490,
+          "score": 42,
+          "steps_since_food": 12,
+          "snake_length": 45,
+          "head": [
+            8,
+            8
+          ],
+          "direction": 2,
+          "food": [
+            4,
+            6
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            0.2,
+            0.444444,
+            0.222222,
+            0.351364,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07,
+            0.08,
+            0.45
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -6.626689,
+            -4.173133,
+            -6.823547
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 2.0
+          },
+          "reachable_space_now_cells": 8,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 7
+          },
+          "chosen_q_minus_best_safe_q": 2.650414,
+          "board_ascii": "ooooooo...\no.....o...\no.....o...\no.....o...\no.....ooo.\no.....oooo\no...*.oooo\no....ooooo\no.ooooooHo\nooo.......",
+          "end_cause": "self_body_mid_body",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100004,
+          "step": 373,
+          "score": 36,
+          "steps_since_food": 15,
+          "snake_length": 39,
+          "head": [
+            8,
+            7
+          ],
+          "direction": 1,
+          "food": [
+            4,
+            5
+          ],
+          "state": [
+            0.0,
+            1.0,
+            0.0,
+            0.3,
+            0.1,
+            0.2,
+            -0.222222,
+            0.444444,
+            0.351364,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.05,
+            0.0,
+            0.05,
+            0.06,
+            0.39
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -16.387239,
+            -6.964452,
+            -7.752072
+          ],
+          "safe_action_ids": [
+            0,
+            2
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 3.0,
+            "right": 1.0,
+            "left": 2.0
+          },
+          "reachable_space_now_cells": 6,
+          "reachable_space_after_actions_cells": {
+            "straight": 5,
+            "right": 0,
+            "left": 5
+          },
+          "chosen_q_minus_best_safe_q": 0.787621,
+          "board_ascii": "....oo....\n....oo....\n....ooooo.\n....oooooo\n.......ooo\n....*..ooo\n.......ooo\n.......oH.\noooo...o..\noooooooo..",
+          "end_cause": "self_body_mid_body",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100005,
+          "step": 531,
+          "score": 46,
+          "steps_since_food": 54,
+          "snake_length": 49,
+          "head": [
+            4,
+            7
+          ],
+          "direction": 0,
+          "food": [
+            6,
+            2
+          ],
+          "state": [
+            0.0,
+            1.0,
+            0.0,
+            0.2,
+            0.1,
+            0.3,
+            0.222222,
+            -0.555556,
+            0.423099,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07,
+            0.0,
+            0.07,
+            0.08,
+            0.49
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -22.364073,
+            -6.719725,
+            -9.408534
+          ],
+          "safe_action_ids": [
+            0,
+            2
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 2.0,
+            "right": 1.0,
+            "left": 3.0
+          },
+          "reachable_space_now_cells": 8,
+          "reachable_space_after_actions_cells": {
+            "straight": 7,
+            "right": 0,
+            "left": 7
+          },
+          "chosen_q_minus_best_safe_q": 2.688809,
+          "board_ascii": "ooo.......\no.o.......\no.o.oo*o..\no.oooooo..\noooooooo..\nooo....oo.\no.oo..ooo.\no..oH.oo..\noooooooo..\n..........",
+          "end_cause": "self_body_mid_body",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100006,
+          "step": 509,
+          "score": 39,
+          "steps_since_food": 43,
+          "snake_length": 42,
+          "head": [
+            2,
+            1
+          ],
+          "direction": 2,
+          "food": [
+            4,
+            9
+          ],
+          "state": [
+            0.0,
+            0.0,
+            1.0,
+            0.3,
+            0.2,
+            0.1,
+            -0.222222,
+            -0.888889,
+            0.647884,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.05,
+            0.05,
+            0.0,
+            0.06,
+            0.42
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -21.044819,
+            -2.258985,
+            6.769615
+          ],
+          "safe_action_ids": [
+            0,
+            1
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "RIGHT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 3.0,
+            "right": 2.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 6,
+          "reachable_space_after_actions_cells": {
+            "straight": 5,
+            "right": 5,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 9.0286,
+          "board_ascii": "...oo.....\n..Hooooooo\noooooooooo\no..ooo..oo\noo.ooo....\n.oooooo...\n..ooooo...\n..........\n..........\n....*.....",
+          "end_cause": "self_body_mid_body",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    },
+    "self_body_tail_area": {
+      "count": 3,
+      "death_causes": {
+        "self_body_tail_area": 3
+      },
+      "chosen_action_counts": {
+        "LEFT": 1,
+        "RIGHT": 2
+      },
+      "best_safe_action_counts": {
+        "RIGHT": 1,
+        "STRAIGHT": 2
+      },
+      "n_safe_actions_counts": {
+        "1": 1,
+        "2": 2
+      },
+      "mean_chosen_q": -4.9669,
+      "mean_best_safe_q": -7.7445,
+      "mean_chosen_q_minus_best_safe_q": 2.7776,
+      "median_chosen_q_minus_best_safe_q": 2.8275,
+      "mean_q_gap_top2": 2.7776,
+      "mean_snake_length": 42.33,
+      "mean_score": 39.33,
+      "mean_obstacle_distance_straight": 2.67,
+      "mean_obstacle_distance_right": 2.0,
+      "mean_obstacle_distance_left": 1.33,
+      "examples": [
+        {
+          "seed": 100130,
+          "step": 854,
+          "score": 52,
+          "steps_since_food": 27,
+          "snake_length": 55,
+          "head": [
+            1,
+            3
+          ],
+          "direction": 2,
+          "food": [
+            8,
+            5
+          ],
+          "state": [
+            0.0,
+            0.0,
+            1.0,
+            0.2,
+            0.4,
+            0.1,
+            -0.777778,
+            -0.222222,
+            0.571979,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.19,
+            0.19,
+            0.0,
+            0.18,
+            0.55
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            4.788107,
+            7.712921,
+            7.7984
+          ],
+          "safe_action_ids": [
+            0,
+            1
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "RIGHT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 2.0,
+            "right": 4.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 18,
+          "reachable_space_after_actions_cells": {
+            "straight": 19,
+            "right": 19,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.085479,
+          "board_ascii": ".......ooo\n...oo.oooo\n..ooo.ooo.\n.Ho.o.oo..\noo..o.oo..\n.oo.oooo*.\nooo.oooo..\noo..oooo..\n.oo.oo.o..\n..oooooo..",
+          "end_cause": "self_body_tail_area",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100439,
+          "step": 433,
+          "score": 36,
+          "steps_since_food": 32,
+          "snake_length": 39,
+          "head": [
+            1,
+            0
+          ],
+          "direction": 0,
+          "food": [
+            6,
+            7
+          ],
+          "state": [
+            0.0,
+            1.0,
+            1.0,
+            0.4,
+            0.1,
+            0.1,
+            0.555556,
+            0.777778,
+            0.675862,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03,
+            0.0,
+            0.0,
+            0.04,
+            0.39
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -22.646433,
+            -19.818947,
+            -27.27972
+          ],
+          "safe_action_ids": [
+            0
+          ],
+          "safe_action_names": [
+            "STRAIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            0,
+            1,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 4.0,
+            "right": 1.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 4,
+          "reachable_space_after_actions_cells": {
+            "straight": 3,
+            "right": 0,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 2.827486,
+          "board_ascii": "oH...ooooo\noooooo...o\noo.......o\no........o\no........o\no........o\no........o\no.....*..o\no........o\noooooooooo",
+          "end_cause": "self_body_tail_area",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100497,
+          "step": 278,
+          "score": 30,
+          "steps_since_food": 7,
+          "snake_length": 33,
+          "head": [
+            3,
+            5
+          ],
+          "direction": 3,
+          "food": [
+            7,
+            8
+          ],
+          "state": [
+            0.0,
+            1.0,
+            0.0,
+            0.2,
+            0.1,
+            0.2,
+            -0.333333,
+            0.444444,
+            0.392837,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.04,
+            0.0,
+            0.04,
+            0.05,
+            0.33
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -8.300011,
+            -2.880069,
+            -15.500552
+          ],
+          "safe_action_ids": [
+            0,
+            2
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 2.0,
+            "right": 1.0,
+            "left": 2.0
+          },
+          "reachable_space_now_cells": 5,
+          "reachable_space_after_actions_cells": {
+            "straight": 4,
+            "right": 0,
+            "left": 4
+          },
+          "chosen_q_minus_best_safe_q": 5.419942,
+          "board_ascii": ".oo.......\n.oo.......\n.ooo......\n.o.ooooo..\n.o..oooo..\n.o.Ho.....\n.oooo.....\n.ooo......\n.ooo...*..\n..oo......",
+          "end_cause": "self_body_tail_area",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    },
+    "wall_bottom": {
+      "count": 55,
+      "death_causes": {
+        "wall_bottom": 55
+      },
+      "chosen_action_counts": {
+        "RIGHT": 35,
+        "STRAIGHT": 4,
+        "LEFT": 16
+      },
+      "best_safe_action_counts": {
+        "LEFT": 29,
+        "RIGHT": 8,
+        "STRAIGHT": 18
+      },
+      "n_safe_actions_counts": {
+        "1": 33,
+        "2": 22
+      },
+      "mean_chosen_q": -5.1577,
+      "mean_best_safe_q": -11.4565,
+      "mean_chosen_q_minus_best_safe_q": 6.2989,
+      "median_chosen_q_minus_best_safe_q": 5.6133,
+      "mean_q_gap_top2": 5.6533,
+      "mean_snake_length": 43.84,
+      "mean_score": 40.84,
+      "mean_obstacle_distance_straight": 2.76,
+      "mean_obstacle_distance_right": 1.49,
+      "mean_obstacle_distance_left": 3.47,
+      "examples": [
+        {
+          "seed": 100000,
+          "step": 336,
+          "score": 34,
+          "steps_since_food": 14,
+          "snake_length": 37,
+          "head": [
+            9,
+            9
+          ],
+          "direction": 0,
+          "food": [
+            4,
+            3
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            1.0,
+            -0.555556,
+            -0.666667,
+            0.613631,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.12,
+            0.13,
+            0.37
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -52.419731,
+            -0.851457,
+            -1.526062
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 10.0
+          },
+          "reachable_space_now_cells": 13,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 12
+          },
+          "chosen_q_minus_best_safe_q": 0.674605,
+          "board_ascii": "......ooo.\n.....oo.o.\n........o.\n....*...o.\n...oooooo.\n...o...oo.\n..ooooo...\n..o.oooo..\n..oooo.oo.\n...oo...oH",
+          "end_cause": "wall_bottom",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100046,
+          "step": 375,
+          "score": 36,
+          "steps_since_food": 16,
+          "snake_length": 39,
+          "head": [
+            2,
+            9
+          ],
+          "direction": 1,
+          "food": [
+            1,
+            9
+          ],
+          "state": [
+            1.0,
+            0.0,
+            0.0,
+            0.1,
+            0.3,
+            0.4,
+            0.0,
+            0.111111,
+            0.078567,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04,
+            0.03,
+            0.08,
+            0.39
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -6.987251,
+            -13.41957,
+            -18.433764
+          ],
+          "safe_action_ids": [
+            1,
+            2
+          ],
+          "safe_action_names": [
+            "RIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            1,
+            0,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 3.0,
+            "left": 4.0
+          },
+          "reachable_space_now_cells": 8,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 4,
+            "left": 3
+          },
+          "chosen_q_minus_best_safe_q": 6.432319,
+          "board_ascii": "..........\n..........\n..........\n........oo\n.......ooo\n.ooooooooo\noooooooooo\nooo......o\n..ooooo..o\n.*H...oooo",
+          "end_cause": "wall_bottom",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100048,
+          "step": 454,
+          "score": 42,
+          "steps_since_food": 10,
+          "snake_length": 45,
+          "head": [
+            9,
+            9
+          ],
+          "direction": 0,
+          "food": [
+            8,
+            2
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            1.0,
+            -0.111111,
+            -0.777778,
+            0.555556,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.18,
+            0.19,
+            0.45
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -53.425591,
+            -5.875401,
+            -7.462021
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 10.0
+          },
+          "reachable_space_now_cells": 19,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 18
+          },
+          "chosen_q_minus_best_safe_q": 1.586619,
+          "board_ascii": "oooo......\noooooooo..\nooo....o*.\noo.....o..\n.......o..\n.......oo.\n........o.\n..ooooooo.\nooo....oo.\noooooooooH",
+          "end_cause": "wall_bottom",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100067,
+          "step": 786,
+          "score": 49,
+          "steps_since_food": 0,
+          "snake_length": 52,
+          "head": [
+            7,
+            9
+          ],
+          "direction": 1,
+          "food": [
+            5,
+            9
+          ],
+          "state": [
+            1.0,
+            0.0,
+            0.0,
+            0.1,
+            0.6,
+            0.3,
+            0.0,
+            0.222222,
+            0.157135,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08,
+            0.03,
+            0.12,
+            0.52
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -14.048468,
+            -17.14929,
+            -30.647903
+          ],
+          "safe_action_ids": [
+            1,
+            2
+          ],
+          "safe_action_names": [
+            "RIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            1,
+            0,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 6.0,
+            "left": 3.0
+          },
+          "reachable_space_now_cells": 12,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 8,
+            "left": 3
+          },
+          "chosen_q_minus_best_safe_q": 3.100822,
+          "board_ascii": "......ooo.\noo....ooo.\noo....oooo\noo...oo..o\noo...o...o\no....ooooo\no....ooooo\no..ooooooo\noooo...oo.\noo...*.H..",
+          "end_cause": "wall_bottom",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100082,
+          "step": 819,
+          "score": 49,
+          "steps_since_food": 9,
+          "snake_length": 52,
+          "head": [
+            6,
+            9
+          ],
+          "direction": 2,
+          "food": [
+            2,
+            4
+          ],
+          "state": [
+            0.0,
+            1.0,
+            1.0,
+            0.7,
+            0.1,
+            0.1,
+            0.444444,
+            0.555556,
+            0.503077,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.15,
+            0.0,
+            0.0,
+            0.16,
+            0.52
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -9.04248,
+            -36.312862,
+            -8.795572
+          ],
+          "safe_action_ids": [
+            0
+          ],
+          "safe_action_names": [
+            "STRAIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            0,
+            1,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 7.0,
+            "right": 1.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 16,
+          "reachable_space_after_actions_cells": {
+            "straight": 15,
+            "right": 0,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.246908,
+          "board_ascii": "ooooooooo.\noo........\noo.....ooo\noo....oo.o\n.o*...o..o\n.o....oooo\n.o....oooo\n.ooooooooo\n.....ooooo\n......Hooo",
+          "end_cause": "wall_bottom",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    },
+    "wall_left": {
+      "count": 19,
+      "death_causes": {
+        "wall_left": 19
+      },
+      "chosen_action_counts": {
+        "STRAIGHT": 8,
+        "LEFT": 10,
+        "RIGHT": 1
+      },
+      "best_safe_action_counts": {
+        "LEFT": 7,
+        "STRAIGHT": 7,
+        "RIGHT": 5
+      },
+      "n_safe_actions_counts": {
+        "1": 18,
+        "2": 1
+      },
+      "mean_chosen_q": -12.4483,
+      "mean_best_safe_q": -23.0271,
+      "mean_chosen_q_minus_best_safe_q": 10.5788,
+      "median_chosen_q_minus_best_safe_q": 8.4981,
+      "mean_q_gap_top2": 6.5767,
+      "mean_snake_length": 42.16,
+      "mean_score": 39.16,
+      "mean_obstacle_distance_straight": 3.53,
+      "mean_obstacle_distance_right": 2.79,
+      "mean_obstacle_distance_left": 1.47,
+      "examples": [
+        {
+          "seed": 100040,
+          "step": 498,
+          "score": 43,
+          "steps_since_food": 15,
+          "snake_length": 46,
+          "head": [
+            0,
+            6
+          ],
+          "direction": 2,
+          "food": [
+            0,
+            9
+          ],
+          "state": [
+            1.0,
+            0.0,
+            0.0,
+            0.1,
+            0.3,
+            0.4,
+            0.0,
+            -0.333333,
+            0.235702,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.07,
+            0.06,
+            0.14,
+            0.46
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -9.405832,
+            -13.266516,
+            -10.691982
+          ],
+          "safe_action_ids": [
+            1,
+            2
+          ],
+          "safe_action_names": [
+            "RIGHT",
+            "LEFT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            1,
+            0,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 3.0,
+            "left": 4.0
+          },
+          "reachable_space_now_cells": 14,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 7,
+            "left": 6
+          },
+          "chosen_q_minus_best_safe_q": 1.28615,
+          "board_ascii": "oooooooooo\no.......oo\no.......oo\noooo......\n...o......\n...o......\nHo.oo...oo\n.oo.oooooo\n..oo.....o\n*..ooooooo",
+          "end_cause": "wall_left",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100049,
+          "step": 385,
+          "score": 40,
+          "steps_since_food": 0,
+          "snake_length": 43,
+          "head": [
+            0,
+            7
+          ],
+          "direction": 3,
+          "food": [
+            7,
+            0
+          ],
+          "state": [
+            0.0,
+            1.0,
+            1.0,
+            0.8,
+            0.1,
+            0.1,
+            0.777778,
+            0.777778,
+            0.777778,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.07,
+            0.0,
+            0.0,
+            0.08,
+            0.43
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -27.930899,
+            -48.320484,
+            -19.501289
+          ],
+          "safe_action_ids": [
+            0
+          ],
+          "safe_action_names": [
+            "STRAIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            0,
+            1,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 8.0,
+            "right": 1.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 8,
+          "reachable_space_after_actions_cells": {
+            "straight": 7,
+            "right": 0,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 8.429609,
+          "board_ascii": ".oo....*..\n.oo.......\n.o........\n.o.....ooo\n.o.....o.o\n.o.....o.o\n.ooooooo.o\nHooo..oo.o\noo.ooooooo\n.....oooo.",
+          "end_cause": "wall_left",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100076,
+          "step": 522,
+          "score": 44,
+          "steps_since_food": 15,
+          "snake_length": 47,
+          "head": [
+            0,
+            0
+          ],
+          "direction": 3,
+          "food": [
+            4,
+            8
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            0.7,
+            0.1,
+            -0.888889,
+            0.444444,
+            0.702728,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.08,
+            0.0,
+            0.09,
+            0.47
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -23.598074,
+            -17.789789,
+            -7.66432
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 7.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 9,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 8,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 10.125469,
+          "board_ascii": "H......oo.\noooo..ooo.\n.oooooo.o.\n.ooooo..o.\noo.o....o.\noo.o....o.\noo......o.\no.......o.\no...*...o.\nooooooooo.",
+          "end_cause": "wall_left",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100095,
+          "step": 314,
+          "score": 33,
+          "steps_since_food": 27,
+          "snake_length": 36,
+          "head": [
+            0,
+            0
+          ],
+          "direction": 2,
+          "food": [
+            8,
+            7
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            0.2,
+            -0.888889,
+            -0.777778,
+            0.835183,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.01,
+            0.02,
+            0.36
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -12.465054,
+            -21.947601,
+            -22.375008
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 2.0
+          },
+          "reachable_space_now_cells": 2,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 1
+          },
+          "chosen_q_minus_best_safe_q": 9.909954,
+          "board_ascii": "Hooooooo..\n.ooo...ooo\noo.ooooooo\no.o.......\no.o.......\no.o.......\no.o.......\no.o.....*.\nooo.......\n..........",
+          "end_cause": "wall_left",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100107,
+          "step": 389,
+          "score": 34,
+          "steps_since_food": 12,
+          "snake_length": 37,
+          "head": [
+            0,
+            1
+          ],
+          "direction": 2,
+          "food": [
+            0,
+            0
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            0.2,
+            0.1,
+            0.0,
+            0.111111,
+            0.078567,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.01,
+            0.0,
+            0.02,
+            0.37
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -22.183563,
+            -24.68865,
+            -26.032951
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 2.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 2,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 1,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 2.505087,
+          "board_ascii": "*oooooooo.\nHooooooooo\noooooooooo\no.......oo\no.........\no.........\no.........\no.........\no.........\no.........",
+          "end_cause": "wall_left",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    },
+    "wall_right": {
+      "count": 16,
+      "death_causes": {
+        "wall_right": 16
+      },
+      "chosen_action_counts": {
+        "RIGHT": 8,
+        "LEFT": 7,
+        "STRAIGHT": 1
+      },
+      "best_safe_action_counts": {
+        "LEFT": 5,
+        "STRAIGHT": 7,
+        "RIGHT": 4
+      },
+      "n_safe_actions_counts": {
+        "1": 13,
+        "2": 3
+      },
+      "mean_chosen_q": -10.5312,
+      "mean_best_safe_q": -15.9461,
+      "mean_chosen_q_minus_best_safe_q": 5.4149,
+      "median_chosen_q_minus_best_safe_q": 3.1182,
+      "mean_q_gap_top2": 4.3443,
+      "mean_snake_length": 45.12,
+      "mean_score": 42.12,
+      "mean_obstacle_distance_straight": 2.88,
+      "mean_obstacle_distance_right": 2.0,
+      "mean_obstacle_distance_left": 2.12,
+      "examples": [
+        {
+          "seed": 100017,
+          "step": 406,
+          "score": 39,
+          "steps_since_food": 46,
+          "snake_length": 42,
+          "head": [
+            9,
+            7
+          ],
+          "direction": 3,
+          "food": [
+            8,
+            0
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            0.7,
+            0.777778,
+            -0.111111,
+            0.555556,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.06,
+            0.07,
+            0.42
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -16.353567,
+            0.828191,
+            -23.456144
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 7.0
+          },
+          "reachable_space_now_cells": 7,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 6
+          },
+          "chosen_q_minus_best_safe_q": 24.284335,
+          "board_ascii": "........*.\n..........\n..........\noo......oo\noo...ooooo\noooo.....o\noo.ooooooo\n.oo......H\n..oooooooo\n....oooooo",
+          "end_cause": "wall_right",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100031,
+          "step": 448,
+          "score": 33,
+          "steps_since_food": 17,
+          "snake_length": 36,
+          "head": [
+            9,
+            7
+          ],
+          "direction": 3,
+          "food": [
+            9,
+            0
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            0.2,
+            0.777778,
+            0.0,
+            0.549972,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.01,
+            0.02,
+            0.36
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -24.288202,
+            -10.938233,
+            -24.104305
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 2.0
+          },
+          "reachable_space_now_cells": 2,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 1
+          },
+          "chosen_q_minus_best_safe_q": 13.166072,
+          "board_ascii": ".........*\n..........\n...o....oo\n...o...ooo\n...o..oooo\n...o..o.oo\n...o..oooo\n...o..oo.H\n...o..oooo\n...oooooo.",
+          "end_cause": "wall_right",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100045,
+          "step": 477,
+          "score": 41,
+          "steps_since_food": 67,
+          "snake_length": 44,
+          "head": [
+            9,
+            0
+          ],
+          "direction": 3,
+          "food": [
+            0,
+            7
+          ],
+          "state": [
+            1.0,
+            1.0,
+            0.0,
+            0.1,
+            0.1,
+            0.8,
+            -0.777778,
+            -1.0,
+            0.895806,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.07,
+            0.08,
+            0.44
+          ],
+          "action": 1,
+          "action_name": "RIGHT",
+          "q_values": [
+            -39.816238,
+            -10.419717,
+            -15.848567
+          ],
+          "safe_action_ids": [
+            2
+          ],
+          "safe_action_names": [
+            "LEFT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            1,
+            0
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 1.0,
+            "left": 8.0
+          },
+          "reachable_space_now_cells": 8,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 0,
+            "left": 7
+          },
+          "chosen_q_minus_best_safe_q": 5.42885,
+          "board_ascii": "oo.......H\noooooooooo\nooo.ooooo.\noo.oo.o.oo\noo.ooooooo\noooo.oo...\n......o...\n*.........\n..........\n..........",
+          "end_cause": "wall_right",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100053,
+          "step": 381,
+          "score": 36,
+          "steps_since_food": 74,
+          "snake_length": 39,
+          "head": [
+            9,
+            6
+          ],
+          "direction": 1,
+          "food": [
+            5,
+            0
+          ],
+          "state": [
+            0.0,
+            1.0,
+            1.0,
+            0.4,
+            0.1,
+            0.1,
+            -0.666667,
+            0.444444,
+            0.566558,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.03,
+            0.0,
+            0.0,
+            0.04,
+            0.39
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -9.722,
+            -10.599818,
+            -9.658843
+          ],
+          "safe_action_ids": [
+            0
+          ],
+          "safe_action_names": [
+            "STRAIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            0,
+            1,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 4.0,
+            "right": 1.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 4,
+          "reachable_space_after_actions_cells": {
+            "straight": 3,
+            "right": 0,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.063157,
+          "board_ascii": ".....*ooo.\n......oooo\n.......ooo\n.......ooo\n.......ooo\no.......oo\noo.oo...oH\n.oooo...o.\n..ooo...o.\n....ooooo.",
+          "end_cause": "wall_right",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100078,
+          "step": 446,
+          "score": 43,
+          "steps_since_food": 25,
+          "snake_length": 46,
+          "head": [
+            9,
+            5
+          ],
+          "direction": 1,
+          "food": [
+            7,
+            9
+          ],
+          "state": [
+            0.0,
+            0.0,
+            1.0,
+            0.5,
+            0.2,
+            0.1,
+            0.444444,
+            0.222222,
+            0.351364,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.09,
+            0.01,
+            0.0,
+            0.11,
+            0.46
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -7.602525,
+            -8.181428,
+            -6.870559
+          ],
+          "safe_action_ids": [
+            0,
+            1
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "RIGHT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 5.0,
+            "right": 2.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 11,
+          "reachable_space_after_actions_cells": {
+            "straight": 9,
+            "right": 1,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.731966,
+          "board_ascii": "..........\n..ooo.....\n..oooooooo\n..oooooooo\n..o.oooooo\n..o...oo.H\n..o....oo.\n..o..oooo.\n..oooo.oo.\n...oo..*..",
+          "end_cause": "wall_right",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    },
+    "wall_top": {
+      "count": 9,
+      "death_causes": {
+        "wall_top": 9
+      },
+      "chosen_action_counts": {
+        "STRAIGHT": 1,
+        "LEFT": 8
+      },
+      "best_safe_action_counts": {
+        "RIGHT": 8,
+        "STRAIGHT": 1
+      },
+      "n_safe_actions_counts": {
+        "1": 6,
+        "2": 3
+      },
+      "mean_chosen_q": -3.4575,
+      "mean_best_safe_q": -8.0355,
+      "mean_chosen_q_minus_best_safe_q": 4.578,
+      "median_chosen_q_minus_best_safe_q": 3.7641,
+      "mean_q_gap_top2": 4.3675,
+      "mean_snake_length": 49.0,
+      "mean_score": 46.0,
+      "mean_obstacle_distance_straight": 2.22,
+      "mean_obstacle_distance_right": 5.67,
+      "mean_obstacle_distance_left": 1.0,
+      "examples": [
+        {
+          "seed": 100072,
+          "step": 425,
+          "score": 35,
+          "steps_since_food": 0,
+          "snake_length": 38,
+          "head": [
+            7,
+            0
+          ],
+          "direction": 3,
+          "food": [
+            2,
+            0
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            0.3,
+            0.1,
+            0.0,
+            -0.555556,
+            0.392837,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.04,
+            0.0,
+            0.05,
+            0.38
+          ],
+          "action": 0,
+          "action_name": "STRAIGHT",
+          "q_values": [
+            -10.359566,
+            -18.52405,
+            -16.629004
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 3.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 5,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 4,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 8.164484,
+          "board_ascii": "..*ooooH..\n.ooooooo..\n.o.ooooooo\n.o.o.....o\n.o.o.....o\n.o.o.....o\n.o.o......\n.o.o......\n.ooo......\n.oo.......",
+          "end_cause": "wall_top",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100157,
+          "step": 605,
+          "score": 52,
+          "steps_since_food": 0,
+          "snake_length": 55,
+          "head": [
+            9,
+            0
+          ],
+          "direction": 0,
+          "food": [
+            6,
+            0
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            0.9,
+            0.1,
+            -0.333333,
+            0.0,
+            0.235702,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.17,
+            0.0,
+            0.17,
+            0.55
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -21.696569,
+            -10.409505,
+            -7.169368
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 9.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 17,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 17,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 3.240137,
+          "board_ascii": "......*.oH\n.......oo.\n.ooooooo..\n.o.oooo...\noooo..o...\nooo.ooo...\noo..ooo...\nooo.ooooo.\nooo.oooooo\n....oooooo",
+          "end_cause": "wall_top",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100179,
+          "step": 486,
+          "score": 44,
+          "steps_since_food": 6,
+          "snake_length": 47,
+          "head": [
+            6,
+            0
+          ],
+          "direction": 0,
+          "food": [
+            1,
+            8
+          ],
+          "state": [
+            0.0,
+            0.0,
+            1.0,
+            0.4,
+            0.2,
+            0.1,
+            -0.555556,
+            0.888889,
+            0.741204,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08,
+            0.08,
+            0.0,
+            0.09,
+            0.47
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -20.96084,
+            1.062349,
+            1.778378
+          ],
+          "safe_action_ids": [
+            0,
+            1
+          ],
+          "safe_action_names": [
+            "STRAIGHT",
+            "RIGHT"
+          ],
+          "n_safe_actions": 2,
+          "danger_flags": [
+            0,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 4.0,
+            "right": 2.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 9,
+          "reachable_space_after_actions_cells": {
+            "straight": 8,
+            "right": 8,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 0.71603,
+          "board_ascii": "ooo.ooH...\noooooo....\n.oooooooo.\n..ooooo.oo\n.........o\n.........o\n....oooo.o\n.....ooooo\n.*...ooooo\n.......ooo",
+          "end_cause": "wall_top",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100196,
+          "step": 317,
+          "score": 36,
+          "steps_since_food": 5,
+          "snake_length": 39,
+          "head": [
+            9,
+            0
+          ],
+          "direction": 0,
+          "food": [
+            5,
+            2
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            1.0,
+            0.1,
+            -0.444444,
+            0.222222,
+            0.351364,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.09,
+            0.0,
+            0.1,
+            0.39
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -24.200792,
+            -11.154049,
+            -6.743155
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 10.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 10,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 9,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 4.410894,
+          "board_ascii": ".....ooooH\n.......oo.\n.....*.oo.\n.......oo.\n...oo..oo.\n...ooo.oo.\n...o.o.oo.\n...o.o.oo.\n...o.oooo.\n...oooooo.",
+          "end_cause": "wall_top",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        },
+        {
+          "seed": 100235,
+          "step": 761,
+          "score": 56,
+          "steps_since_food": 6,
+          "snake_length": 59,
+          "head": [
+            9,
+            0
+          ],
+          "direction": 0,
+          "food": [
+            4,
+            1
+          ],
+          "state": [
+            1.0,
+            0.0,
+            1.0,
+            0.1,
+            1.0,
+            0.1,
+            -0.555556,
+            0.111111,
+            0.400617,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.22,
+            0.0,
+            0.23,
+            0.59
+          ],
+          "action": 2,
+          "action_name": "LEFT",
+          "q_values": [
+            -22.629644,
+            -7.726771,
+            -5.849167
+          ],
+          "safe_action_ids": [
+            1
+          ],
+          "safe_action_names": [
+            "RIGHT"
+          ],
+          "n_safe_actions": 1,
+          "danger_flags": [
+            1,
+            0,
+            1
+          ],
+          "chosen_was_dangerous": true,
+          "safe_alternative_exists": true,
+          "obstacle_distance_cells": {
+            "straight": 1.0,
+            "right": 10.0,
+            "left": 1.0
+          },
+          "reachable_space_now_cells": 23,
+          "reachable_space_after_actions_cells": {
+            "straight": 0,
+            "right": 22,
+            "left": 0
+          },
+          "chosen_q_minus_best_safe_q": 1.877604,
+          "board_ascii": "oo...ooooH\noo..*oooo.\noo....ooo.\noooo..ooo.\noooo..ooo.\nooooooooo.\nooooooooo.\no.....o...\nooooooo...\n..........",
+          "end_cause": "wall_top",
+          "is_fatal_reckless": true,
+          "is_fatal_forced": false
+        }
+      ]
+    }
+  }
+}

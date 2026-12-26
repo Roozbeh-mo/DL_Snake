@@ -1,0 +1,4 @@
+[reward_death_penalty_20] group=reward_engineering episodes=1500 seed=2026 gamma=0.99 encoder=legacy masking=False trap=0.0 reward_override={'death_penalty': 20}
+[reward_death_penalty_20] training done in 1362.7s: completed=1500 mean(eps-greedy)=19.26 best=52 eps=0.0200 steps=284317 model_exported=True
+[reward_death_penalty_20] greedy eval (500 seeds): mean=40.38 median=41.00 std=6.86 min=20 max=57 causes={'self_collision': 360, 'wall': 138, 'timeout_no_food': 2} fatal_reckless=456
+[reward_death_penalty_20] artifacts: E:\DL_TEST\DL_Snake\experiments\phase3\reward_engineering\runs\reward_death_penalty_20

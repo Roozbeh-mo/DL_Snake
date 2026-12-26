@@ -1,0 +1,4 @@
+[exp_eps_decay_0997] training for 1500 episodes seed=2026 overrides={'training': {'epsilon_decay': 0.997}}
+[exp_eps_decay_0997] training done in 737.2s: completed=1500 mean(eps-greedy)=10.51 best=48 eps=0.0200 steps=144029 model_exported=True
+[exp_eps_decay_0997] greedy eval (500 seeds): mean=36.98 median=37.00 std=7.57 min=14 max=58 causes={'self_collision': 359, 'wall': 141}
+[exp_eps_decay_0997] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\exp_eps_decay_0997

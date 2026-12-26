@@ -1,0 +1,18 @@
+# DL Snake — runtime dependencies
+# Tested with: torch 2.16.0+cpu, pygame 2.6.1, numpy 2.3.3, matplotlib 3.10.7,
+# arabic-reshaper 3.0.0, python-bidi 0.6.6, pytest 9.2.0 (Python 3.12)
+#
+# The project runs fully offline: everything below is installed once, and the
+# game never contacts the network afterwards.  On a machine without a GPU use
+# the CPU wheel of PyTorch (see README, "نصب و اجرا"):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+pygame>=2.5
+numpy>=1.26
+matplotlib>=3.8
+# Arabic/Persian joining + right-to-left ordering for the فارسی interface.
+arabic-reshaper>=3.0
+python-bidi>=0.4.2
+
+# Development / tests
+pytest>=8.0

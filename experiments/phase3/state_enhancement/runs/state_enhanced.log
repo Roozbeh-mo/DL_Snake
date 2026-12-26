@@ -1,0 +1,4 @@
+[state_enhanced] group=state_enhancement episodes=1500 seed=2026 gamma=0.99 encoder=extended masking=False trap=0.0 reward_override={}
+[state_enhanced] training done in 1323.6s: completed=1500 mean(eps-greedy)=19.41 best=56 eps=0.0200 steps=274143 model_exported=True
+[state_enhanced] greedy eval (500 seeds): mean=39.64 median=40.00 std=6.85 min=21 max=56 causes={'self_collision': 294, 'wall': 202, 'timeout_no_food': 4} fatal_reckless=452
+[state_enhanced] artifacts: E:\DL_TEST\DL_Snake\experiments\phase3\state_enhancement\runs\state_enhanced

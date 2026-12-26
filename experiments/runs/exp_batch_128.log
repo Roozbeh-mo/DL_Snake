@@ -1,0 +1,4 @@
+[exp_batch_128] training for 1500 episodes seed=2026 overrides={'training': {'batch_size': 128}}
+[exp_batch_128] training done in 1417.5s: completed=1500 mean(eps-greedy)=19.04 best=55 eps=0.0200 steps=260561 model_exported=True
+[exp_batch_128] greedy eval (500 seeds): mean=36.65 median=37.00 std=6.74 min=16 max=56 causes={'self_collision': 390, 'wall': 110}
+[exp_batch_128] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\exp_batch_128

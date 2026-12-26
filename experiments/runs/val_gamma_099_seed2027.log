@@ -1,0 +1,4 @@
+[val_gamma_099_seed2027] training for 1500 episodes seed=2027 overrides={'training': {'gamma': 0.99}}
+[val_gamma_099_seed2027] training done in 1051.1s: completed=1500 mean(eps-greedy)=19.04 best=50 eps=0.0200 steps=277468 model_exported=True
+[val_gamma_099_seed2027] greedy eval (500 seeds): mean=38.96 median=39.00 std=6.39 min=19 max=57 causes={'wall': 180, 'self_collision': 319, 'timeout_no_food': 1}
+[val_gamma_099_seed2027] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\val_gamma_099_seed2027

@@ -1,0 +1,55 @@
+{
+  "name": "val_control_seed2027",
+  "description": "Validation seed 2027: baseline config control",
+  "overrides": {},
+  "episodes": 1500,
+  "seed": 2027,
+  "train_seconds": 1005.07,
+  "training_summary": {
+    "run_id": 1,
+    "episodes_completed": 1500,
+    "episodes_target": 1500,
+    "stopped": false,
+    "steps": 263541,
+    "apples": 28707,
+    "mean_score": 19.138,
+    "best_score": 53,
+    "final_epsilon": 0.02,
+    "duration_s": 1003.0746381000063,
+    "checkpoint_saved": true,
+    "model_exported": true,
+    "persistence_error": null
+  },
+  "variant_settings": {
+    "training": {
+      "episodes": 1500,
+      "learning_rate": 0.001,
+      "gamma": 0.95,
+      "epsilon_start": 1.0,
+      "epsilon_min": 0.02,
+      "epsilon_decay": 0.99,
+      "target_update_freq": 500,
+      "hidden_layers": 2,
+      "neurons": 128,
+      "replay_capacity": 50000,
+      "batch_size": 64,
+      "learning_starts": 500,
+      "max_steps_without_food": 120,
+      "checkpoint_interval": 50
+    },
+    "reward": {
+      "food_reward": 10.0,
+      "death_penalty": 10.0,
+      "step_penalty": 0.01,
+      "distance_reward": 0.2,
+      "repeat_penalty": 0.1,
+      "truncation_penalty": 5.0,
+      "win_reward": 50.0
+    },
+    "playback": {
+      "live_speed": 8.0,
+      "human_speed": 8.0
+    }
+  },
+  "model_path": "E:\\DL_TEST\\DL_Snake\\experiments\\runs\\val_control_seed2027\\models\\dqn_model.pt"
+}

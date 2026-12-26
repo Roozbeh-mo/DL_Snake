@@ -1,0 +1,1 @@
+[val_state_enhanced_seed2027] group=state_enhancement episodes=1500 seed=2027 gamma=0.99 encoder=extended masking=False trap=0.0 reward_override={}

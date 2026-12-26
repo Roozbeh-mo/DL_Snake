@@ -1,0 +1,4 @@
+[exp_neurons_256] training for 1500 episodes seed=2026 overrides={'training': {'neurons': 256}}
+[exp_neurons_256] training done in 1693.8s: completed=1500 mean(eps-greedy)=18.35 best=49 eps=0.0200 steps=249218 model_exported=True
+[exp_neurons_256] greedy eval (500 seeds): mean=35.08 median=36.00 std=7.47 min=6 max=55 causes={'self_collision': 395, 'wall': 105}
+[exp_neurons_256] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\exp_neurons_256
