@@ -1,0 +1,4 @@
+[reward_trap_penalty_050] group=reward_engineering episodes=1500 seed=2026 gamma=0.99 encoder=legacy masking=False trap=0.5 reward_override={}
+[reward_trap_penalty_050] training done in 1429.3s: completed=1500 mean(eps-greedy)=19.39 best=50 eps=0.0200 steps=283382 model_exported=True
+[reward_trap_penalty_050] greedy eval (500 seeds): mean=38.74 median=38.00 std=6.19 min=21 max=52 causes={'wall': 191, 'self_collision': 303, 'timeout_no_food': 6} fatal_reckless=440
+[reward_trap_penalty_050] artifacts: E:\DL_TEST\DL_Snake\experiments\phase3\reward_engineering\runs\reward_trap_penalty_050

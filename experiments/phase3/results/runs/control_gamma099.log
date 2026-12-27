@@ -1,0 +1,4 @@
+[control_gamma099] group=results episodes=1500 seed=2026 gamma=0.99 encoder=legacy masking=False trap=0.0 reward_override={}
+[control_gamma099] training done in 1322.2s: completed=1500 mean(eps-greedy)=19.10 best=51 eps=0.0200 steps=280176 model_exported=True
+[control_gamma099] greedy eval (500 seeds): mean=38.98 median=39.00 std=6.38 min=20 max=56 causes={'self_collision': 287, 'wall': 201, 'timeout_no_food': 12} fatal_reckless=435
+[control_gamma099] artifacts: E:\DL_TEST\DL_Snake\experiments\phase3\results\runs\control_gamma099

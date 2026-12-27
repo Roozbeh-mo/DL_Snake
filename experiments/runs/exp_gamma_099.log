@@ -1,0 +1,4 @@
+[exp_gamma_099] training for 1500 episodes seed=2026 overrides={'training': {'gamma': 0.99}}
+[exp_gamma_099] training done in 1461.8s: completed=1500 mean(eps-greedy)=19.44 best=53 eps=0.0200 steps=284957 model_exported=True
+[exp_gamma_099] greedy eval (500 seeds): mean=40.20 median=40.00 std=6.85 min=22 max=61 causes={'wall': 111, 'self_collision': 382, 'timeout_no_food': 7}
+[exp_gamma_099] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\exp_gamma_099

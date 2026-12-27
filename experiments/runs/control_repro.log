@@ -1,0 +1,4 @@
+[control_repro] training for 1500 episodes seed=2026 overrides={}
+[control_repro] training done in 1339.7s: completed=1500 mean(eps-greedy)=19.08 best=52 eps=0.0200 steps=262868 model_exported=True
+[control_repro] greedy eval (500 seeds): mean=37.44 median=38.00 std=7.11 min=16 max=56 causes={'wall': 136, 'self_collision': 363, 'timeout_no_food': 1}
+[control_repro] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\control_repro

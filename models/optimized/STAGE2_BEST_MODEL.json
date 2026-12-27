@@ -1,0 +1,117 @@
+{
+  "stage": "AI Performance Optimization (Phase 2)",
+  "selected_by": "highest mean score on 500 fixed greedy episodes (epsilon=0), seeds 100000..100499",
+  "source_run": "exp_gamma_099",
+  "source_model": "experiments\\runs\\exp_gamma_099\\models\\dqn_model.pt",
+  "saved_model": "models\\optimized\\dqn_model_stage2_best.pt",
+  "train_seed": 2026,
+  "overrides": {
+    "training": {
+      "gamma": 0.99
+    }
+  },
+  "description": "Discount horizon: gamma 0.99 instead of 0.95",
+  "eval_conditions": {
+    "seed_start": 100000,
+    "episodes": 500,
+    "threads": 2,
+    "max_steps_without_food": 120,
+    "reward_config": {
+      "food_reward": 10.0,
+      "death_penalty": 10.0,
+      "step_penalty": 0.01,
+      "distance_reward": 0.2,
+      "repeat_penalty": 0.1,
+      "truncation_penalty": 5.0,
+      "win_reward": 50.0
+    },
+    "board": [
+      10,
+      10
+    ],
+    "policy": "greedy argmax Q (epsilon=0)"
+  },
+  "score": {
+    "mean": 40.2,
+    "median": 40.0,
+    "std": 6.8453,
+    "min": 22,
+    "max": 61,
+    "p10": 31.0,
+    "p25": 35.0,
+    "p75": 45.0,
+    "p90": 49.0,
+    "zero_scores": 0
+  },
+  "steps": {
+    "mean": 463.13,
+    "median": 453.0,
+    "std": 125.14,
+    "min": 208,
+    "max": 883
+  },
+  "death_causes": {
+    "broad": {
+      "wall": 111,
+      "self_collision": 382,
+      "timeout_no_food": 7
+    },
+    "broad_pct": {
+      "wall": 22.2,
+      "self_collision": 76.4,
+      "timeout_no_food": 1.4
+    },
+    "detailed": {
+      "wall_bottom": 59,
+      "self_body_mid_body": 379,
+      "timeout_no_food": 7,
+      "wall_right": 18,
+      "wall_left": 23,
+      "wall_top": 11,
+      "self_body_tail_area": 3
+    }
+  },
+  "decision_quality": {
+    "danger_steps_total": 493,
+    "reckless_steps": 445,
+    "forced_danger_steps": 48,
+    "reckless_share_of_danger": 0.9026,
+    "reckless_steps_per_episode": 0.89,
+    "forced_steps_per_episode": 0.096,
+    "fatal_danger_episodes": 493,
+    "fatal_reckless": 445,
+    "fatal_forced": 48,
+    "fatal_reckless_share": 0.9026,
+    "average_q_gap_mean": 11.9267,
+    "action_distribution": {
+      "RIGHT": 46340,
+      "STRAIGHT": 142534,
+      "LEFT": 42693
+    },
+    "action_share": {
+      "RIGHT": 0.2001,
+      "STRAIGHT": 0.6155,
+      "LEFT": 0.1844
+    }
+  },
+  "reward": {
+    "mean_total": 432.9595,
+    "median_total": 433.055,
+    "components_mean_per_episode": {
+      "food_reward": 402.0,
+      "win_reward": 0.0,
+      "death_penalty": -9.86,
+      "step_penalty": -4.2195,
+      "distance_reward_positive": 64.9696,
+      "distance_reward_negative": -19.42,
+      "repeat_penalty": -0.4406,
+      "truncation_penalty": -0.07
+    },
+    "distance_shaping_net_mean": 45.5496
+  },
+  "baseline_model_sha256": "97a6938e09da97b020d128da935107ef48871656a34fba03ed42dc223903644b",
+  "saved_model_sha256": "f2cf8971f6e3ba19d6ecb364b2842a6fcbb569d7f3fe21010f80ddccd7683123",
+  "baseline_untouched": true,
+  "saved_checkpoint": "models\\optimized\\dqn_checkpoint_stage2_best.pt",
+  "saved_checkpoint_sha256": "126f022e9a44c9607db0256d02c88b2527aee749f9e34b4ed07bb44f2fca86a3"
+}

@@ -1,0 +1,1 @@
+[action_masking] group=action_masking episodes=1500 seed=2026 gamma=0.99 encoder=legacy masking=True trap=0.0 reward_override={}

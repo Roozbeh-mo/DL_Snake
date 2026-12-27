@@ -1,0 +1,4 @@
+[exp_repeat_penalty_050] training for 1500 episodes seed=2026 overrides={'reward': {'repeat_penalty': 0.5}}
+[exp_repeat_penalty_050] training done in 1344.8s: completed=1500 mean(eps-greedy)=19.26 best=50 eps=0.0200 steps=265725 model_exported=True
+[exp_repeat_penalty_050] greedy eval (500 seeds): mean=36.09 median=36.00 std=7.52 min=12 max=60 causes={'self_collision': 415, 'wall': 85}
+[exp_repeat_penalty_050] artifacts: E:\DL_TEST\DL_Snake\experiments\runs\exp_repeat_penalty_050

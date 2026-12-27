@@ -1,0 +1,1 @@
+[val_reward_death_penalty_20_seed2027] group=reward_engineering episodes=1500 seed=2027 gamma=0.99 encoder=legacy masking=False trap=0.0 reward_override={'death_penalty': 20}

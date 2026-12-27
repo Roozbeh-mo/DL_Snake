@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "total_episodes": 1500,
+  "total_steps": 284317,
+  "total_apples": 28891,
+  "total_wins": 0,
+  "total_losses": 1497,
+  "total_timeouts": 3,
+  "best_score": 52,
+  "last_score": 32,
+  "score_sum": 28891,
+  "survival_steps_sum": 284317,
+  "best_survival_steps": 792,
+  "epsilon": 0.02,
+  "training_runs": 1,
+  "last_training_at": "2026-12-25T18:36:18+00:00",
+  "last_updated": "2026-12-25T18:36:18+00:00",
+  "training_config": {
+    "episodes": 1500,
+    "learning_rate": 0.001,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.02,
+    "epsilon_decay": 0.99,
+    "target_update_freq": 500,
+    "hidden_layers": 2,
+    "neurons": 128,
+    "replay_capacity": 50000,
+    "batch_size": 64,
+    "learning_starts": 500,
+    "max_steps_without_food": 120,
+    "checkpoint_interval": 50
+  },
+  "reward_config": {
+    "food_reward": 10.0,
+    "death_penalty": 20.0,
+    "step_penalty": 0.01,
+    "distance_reward": 0.2,
+    "repeat_penalty": 0.1,
+    "truncation_penalty": 5.0,
+    "win_reward": 50.0
+  }
+}

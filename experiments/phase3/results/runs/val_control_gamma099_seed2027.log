@@ -1,0 +1,1 @@
+[val_control_gamma099_seed2027] group=results episodes=1500 seed=2027 gamma=0.99 encoder=legacy masking=False trap=0.0 reward_override={}
