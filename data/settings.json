@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "training": {
-    "episodes": 250,
+    "episodes": 10000,
     "learning_rate": 0.0005,
     "gamma": 0.99,
     "epsilon_start": 1.0,
@@ -30,7 +30,7 @@
     "win_reward": 50.0
   },
   "playback": {
-    "live_speed": 18.0,
+    "live_speed": 25.0,
     "human_speed": 8.0
   }
 }
